@@ -2,8 +2,6 @@
 
 A terminal-based tool for labeling audio recordings with **positive/negative** sentiment tags.
 
-> **Author:** Mirzahan AKIN — Personal project
-
 ## 📌 What It Does
 
 Plays audio files one by one and lets you categorize each as **positive** or **negative** by pressing a single key. Files are physically moved into labeled subfolders. Progress is saved automatically after every action.
