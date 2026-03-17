@@ -1,0 +1,25 @@
+# Ses verileri (büyük dosyalar, gizli veri)
+recordings/
+*.wav
+
+# Proje dökümanları (paylaşılmayacak)
+*.csv
+format.md
+ses_etiketleme_mentor_prompt.md
+
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# İlerleme dosyası (kişiye özel)
+progress.json
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
